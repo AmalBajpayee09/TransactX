@@ -97,7 +97,7 @@
 
 		<!-- Notification providers -->
 		<firebase-admin.version>9.4.2</firebase-admin.version>
-		<twilio.version>10.6.4</twilio.version>
+		<twilio.version>13.3.1</twilio.version>
 	</properties>
 
 	<repositories>
