@@ -84,7 +84,7 @@
 		Artifact names changed: org.testcontainers:testcontainers-postgresql (note prefix).
 		-->
 		<testcontainers.version>2.0.3</testcontainers.version>
-		<wiremock.version>3.13.0</wiremock.version>
+		<wiremock.version>3.13.3</wiremock.version>
 
 		<!-- Resilience -->
 		<resilience4j.version>2.3.0</resilience4j.version>
