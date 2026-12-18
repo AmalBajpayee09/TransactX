@@ -87,7 +87,7 @@
 		<wiremock.version>3.13.0</wiremock.version>
 
 		<!-- Resilience -->
-		<resilience4j.version>2.3.0</resilience4j.version>
+		<resilience4j.version>2.4.0</resilience4j.version>
 
 		<!-- Mapping -->
 		<mapstruct.version>1.6.3</mapstruct.version>
