@@ -83,7 +83,7 @@
 		The version here is explicit to make it visible - Boot 4 manages it.
 		Artifact names changed: org.testcontainers:testcontainers-postgresql (note prefix).
 		-->
-		<testcontainers.version>2.0.3</testcontainers.version>
+		<testcontainers.version>2.0.5</testcontainers.version>
 		<wiremock.version>3.13.0</wiremock.version>
 
 		<!-- Resilience -->
