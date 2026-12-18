@@ -93,7 +93,7 @@
 		<mapstruct.version>1.6.3</mapstruct.version>
 
 		<!-- Locking -->
-		<redisson.version>3.43.0</redisson.version>
+		<redisson.version>4.9.0</redisson.version>
 
 		<!-- Notification providers -->
 		<firebase-admin.version>9.4.2</firebase-admin.version>
